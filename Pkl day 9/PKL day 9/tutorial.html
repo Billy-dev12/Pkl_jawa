@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutorial & Panduan API</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Fira+Code:wght@400;500&display=swap"
+        rel="stylesheet">
+
+    <script src="assets/js/tywind/config.js"></script>
+    <link rel="stylesheet" href="assets/css/index.css">
+</head>
+
+<body class="bg-gray-950 text-gray-200 font-sans selection:bg-indigo-500/30">
+
+    <!-- Header -->
+    <header class="bg-gray-900/50 border-b border-gray-800 sticky top-0 z-50 backdrop-blur-md">
+        <div class="max-w-5xl mx-auto px-6 py-4 flex items-center justify-between">
+            <div class="flex items-center gap-3">
+                <div
+                    class="w-8 h-8 rounded-lg bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center shadow-lg shadow-indigo-500/20">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 text-white" fill="none" viewBox="0 0 24 24"
+                        stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                            d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5s3.332.477 4.5 1.253v13C19.832 18.477 18.246 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" />
+                    </svg>
+                </div>
+                <h1 class="text-xl font-bold text-white tracking-tight">Tutorial API</h1>
+            </div>
+            <a href="index.html"
+                class="text-sm font-medium text-indigo-400 hover:text-indigo-300 flex items-center gap-2 transition-colors">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <path d="M10 19l-7-7m0 0l7-7m-7 7h18"></path>
+                </svg>
+                Kembali ke Explorer
+            </a>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto px-6 py-12">
+
+        <!-- Introduction -->
+        <section class="mb-16">
+            <h2 class="text-3xl font-bold text-white mb-6">Selamat Datang di Panduan API</h2>
+            <p class="text-gray-400 leading-relaxed text-lg mb-8">
+                API Explorer ini dirancang untuk memudahkan pengembang dalam memahami dan menguji endpoint yang
+                tersedia. Anda dapat melihat data secara real-time, melihat preview visual, dan menyalin format JSON
+                untuk kebutuhan integrasi.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-gray-900/50 border border-gray-800 rounded-2xl p-6">
+                    <div class="w-10 h-10 rounded-xl bg-indigo-500/10 flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-indigo-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path d="M13 10V3L4 14h7v7l9-11h-7z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="text-white font-bold mb-2">Real-time Data</h3>
+                    <p class="text-sm text-gray-500">Semua data diambil langsung dari server utama, memastikan informasi
+                        yang Anda lihat selalu terbaru.</p>
+                </div>
+                <div class="bg-gray-900/50 border border-gray-800 rounded-2xl p-6">
+                    <div class="w-10 h-10 rounded-xl bg-purple-500/10 flex items-center justify-center mb-4">
+                        <svg class="w-6 h-6 text-purple-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path
+                                d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z">
+                            </path>
+                        </svg>
+                    </div>
+                    <h3 class="text-white font-bold mb-2">Visual Preview</h3>
+                    <p class="text-sm text-gray-500">Kami secara otomatis merender gambar dan konten teks agar lebih
+                        mudah dibaca daripada sekadar JSON mentah.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- How to Use -->
+        <section class="mb-16">
+            <h2 class="text-2xl font-bold text-white mb-8 flex items-center gap-3">
+                <span
+                    class="flex items-center justify-center w-8 h-8 rounded-full bg-indigo-500 text-white text-sm">1</span>
+                Cara Menggunakan Explorer
+            </h2>
+
+            <div class="space-y-8">
+                <div class="flex gap-6">
+                    <div class="shrink-0 w-px bg-gray-800 relative">
+                        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-indigo-500"></div>
+                    </div>
+                    <div class="pb-8">
+                        <h4 class="text-white font-bold mb-2">Atur Base URL</h4>
+                        <p class="text-sm text-gray-500 mb-4 leading-relaxed">
+                            Masukkan URL server API Anda di kolom "Base URL" di bagian atas halaman. Secara default, ini
+                            diatur ke <code
+                                class="bg-gray-800 px-1.5 py-0.5 rounded text-indigo-400">http://contoh.com</code>.
+                        </p>
+                        <div class="bg-gray-900 border border-gray-800 rounded-xl p-4 text-xs font-mono text-gray-400">
+                            Tips: Tekan <span class="text-white font-bold">ENTER</span> setelah mengetik URL untuk
+                            langsung memproses data.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="flex gap-6">
+                    <div class="shrink-0 w-px bg-gray-800 relative">
+                        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-indigo-500"></div>
+                    </div>
+                    <div class="pb-8">
+                        <h4 class="text-white font-bold mb-2">Pilih Endpoint</h4>
+                        <p class="text-sm text-gray-500 leading-relaxed">
+                            Gunakan menu navigasi di sebelah kiri untuk memilih data yang ingin Anda lihat. Kami membagi
+                            API menjadi beberapa kategori: Profil, Akademik, dan Fasilitas.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="flex gap-6">
+                    <div class="shrink-0 w-px bg-gray-800 relative">
+                        <div class="absolute top-0 left-1/2 -translate-x-1/2 w-2 h-2 rounded-full bg-indigo-500"></div>
+                    </div>
+                    <div>
+                        <h4 class="text-white font-bold mb-2">Analisis Response</h4>
+                        <p class="text-sm text-gray-500 leading-relaxed">
+                            Data akan muncul dalam dua format:
+                        <ul class="list-disc list-inside mt-2 space-y-1">
+                            <li><span class="text-indigo-400">Visual Preview</span>: Kartu konten dan galeri gambar.
+                            </li>
+                            <li><span class="text-indigo-400">JSON Output</span>: Data mentah yang bisa Anda salin.</li>
+                        </ul>
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- API Reference -->
+        <section class="mb-16">
+            <h2 class="text-2xl font-bold text-white mb-8 flex items-center gap-3">
+                <span
+                    class="flex items-center justify-center w-8 h-8 rounded-full bg-indigo-500 text-white text-sm">2</span>
+                Daftar Endpoint Utama
+            </h2>
+
+            <div class="space-y-4">
+                <!-- Profil -->
+                <div class="bg-gray-900/30 border border-gray-800 rounded-2xl overflow-hidden">
+                    <div class="px-6 py-4 bg-gray-900/50 border-b border-gray-800">
+                        <h3 class="text-sm font-bold text-white uppercase tracking-wider">Profil Sekolah</h3>
+                    </div>
+                    <div class="p-6 space-y-4 text-sm">
+                        <div class="flex items-start justify-between gap-4">
+                            <div>
+                                <code class="text-emerald-400">/api/profiles?type=profil</code>
+                                <p class="text-gray-500 mt-1">Mengambil informasi umum profil sekolah.</p>
+                            </div>
+                            <span
+                                class="px-2 py-0.5 bg-emerald-500/10 text-emerald-500 text-[10px] font-bold rounded">GET</span>
+                        </div>
+                        <div class="flex items-start justify-between gap-4">
+                            <div>
+                                <code class="text-emerald-400">/api/profiles?type=visi_misi</code>
+                                <p class="text-gray-500 mt-1">Mengambil data Visi, Misi, dan Tujuan sekolah.</p>
+                            </div>
+                            <span
+                                class="px-2 py-0.5 bg-emerald-500/10 text-emerald-500 text-[10px] font-bold rounded">GET</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Akademik -->
+                <div class="bg-gray-900/30 border border-gray-800 rounded-2xl overflow-hidden">
+                    <div class="px-6 py-4 bg-gray-900/50 border-b border-gray-800">
+                        <h3 class="text-sm font-bold text-white uppercase tracking-wider">Akademik</h3>
+                    </div>
+                    <div class="p-6 space-y-4 text-sm">
+                        <div class="flex items-start justify-between gap-4">
+                            <div>
+                                <code class="text-emerald-400">/api/kejuruans</code>
+                                <p class="text-gray-500 mt-1">Daftar semua jurusan/kompetensi keahlian.</p>
+                            </div>
+                            <span
+                                class="px-2 py-0.5 bg-emerald-500/10 text-emerald-500 text-[10px] font-bold rounded">GET</span>
+                        </div>
+                        <div class="flex items-start justify-between gap-4">
+                            <div>
+                                <code class="text-emerald-400">/api/achievements</code>
+                                <p class="text-gray-500 mt-1">Daftar prestasi siswa dan sekolah.</p>
+                            </div>
+                            <span
+                                class="px-2 py-0.5 bg-emerald-500/10 text-emerald-500 text-[10px] font-bold rounded">GET</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Media -->
+                <div class="bg-gray-900/30 border border-gray-800 rounded-2xl overflow-hidden">
+                    <div class="px-6 py-4 bg-gray-900/50 border-b border-gray-800">
+                        <h3 class="text-sm font-bold text-white uppercase tracking-wider">Fasilitas & Media</h3>
+                    </div>
+                    <div class="p-6 space-y-4 text-sm">
+                        <div class="flex items-start justify-between gap-4">
+                            <div>
+                                <code class="text-emerald-400">/api/news</code>
+                                <p class="text-gray-500 mt-1">Berita terbaru seputar kegiatan sekolah.</p>
+                            </div>
+                            <span
+                                class="px-2 py-0.5 bg-emerald-500/10 text-emerald-500 text-[10px] font-bold rounded">GET</span>
+                        </div>
+                        <div class="flex items-start justify-between gap-4">
+                            <div>
+                                <code class="text-emerald-400">/api/galleries</code>
+                                <p class="text-gray-500 mt-1">Koleksi foto kegiatan dan fasilitas.</p>
+                            </div>
+                            <span
+                                class="px-2 py-0.5 bg-emerald-500/10 text-emerald-500 text-[10px] font-bold rounded">GET</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Code Example -->
+        <section>
+            <h2 class="text-2xl font-bold text-white mb-8 flex items-center gap-3">
+                <span
+                    class="flex items-center justify-center w-8 h-8 rounded-full bg-indigo-500 text-white text-sm">3</span>
+                Contoh Integrasi (JavaScript)
+            </h2>
+
+            <div class="bg-[#0d1117] rounded-2xl border border-gray-800 overflow-hidden shadow-2xl">
+                <div class="px-6 py-3 bg-gray-900/50 border-b border-gray-800 flex items-center justify-between">
+                    <span class="text-xs font-mono text-gray-400">app.js</span>
+                    <div class="flex gap-1.5">
+                        <div class="w-2.5 h-2.5 rounded-full bg-red-500/20 border border-red-500/50"></div>
+                        <div class="w-2.5 h-2.5 rounded-full bg-yellow-500/20 border border-yellow-500/50"></div>
+                        <div class="w-2.5 h-2.5 rounded-full bg-green-500/20 border border-green-500/50"></div>
+                    </div>
+                </div>
+                <pre class="p-6 text-sm font-mono leading-relaxed overflow-x-auto">
+<span class="text-purple-400">const</span> <span class="text-blue-400">BASE_URL</span> = <span class="text-green-400">'http://127.0.0.1:8000'</span>;
+
+<span class="text-gray-500">// Fungsi untuk mengambil data berita</span>
+<span class="text-purple-400">async function</span> <span class="text-yellow-400">getNews</span>() {
+  <span class="text-purple-400">try</span> {
+    <span class="text-purple-400">const</span> <span class="text-blue-400">response</span> = <span class="text-purple-400">await</span> <span class="text-yellow-400">fetch</span>(<span class="text-green-400">`${BASE_URL}/api/news`</span>);
+    <span class="text-purple-400">const</span> <span class="text-blue-400">data</span> = <span class="text-purple-400">await</span> <span class="text-blue-400">response</span>.<span class="text-yellow-400">json</span>();
+    
+    <span class="text-blue-400">console</span>.<span class="text-yellow-400">log</span>(<span class="text-blue-400">data</span>);
+  } <span class="text-purple-400">catch</span> (<span class="text-blue-400">error</span>) {
+    <span class="text-blue-400">console</span>.<span class="text-yellow-400">error</span>(<span class="text-green-400">'Gagal mengambil data:'</span>, <span class="text-blue-400">error</span>);
+  }
+}</pre>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="max-w-4xl mx-auto px-6 py-12 border-t border-gray-800 text-center">
+        <p class="text-sm text-gray-500">© 2026 API Explorer Documentation. Dibuat untuk kemudahan integrasi.</p>
+    </footer>
+
+</body>
+
+</html>
